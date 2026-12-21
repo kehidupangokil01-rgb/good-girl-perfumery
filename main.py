@@ -4,9 +4,9 @@
 The recipe: a 20g Good Girl-inspired batch with every public note weighed
 in grams, numbered mixing steps, 21 days of maceration, and a patch test.
 """
+
 import os
 from pathlib import Path
-
 RECIPE = (
     "Good Girl-inspired (not affiliated), 20g batch: almond oil 0.4g, coffee absolute 0.3g, "
     "tuberose absolute 0.5g, jasmine sambac absolute 0.6g, tonka bean absolute 0.4g, "
